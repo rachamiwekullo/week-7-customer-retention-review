@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+/otieno_orders_practice.xlsx
+/otieno_orders_cleaned.xlsx
